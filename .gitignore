@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.docker/
+.context/
+.context-layer/
+*.log
+.DS_Store
+coverage/
